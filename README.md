@@ -17,15 +17,6 @@ I am a frontend/web developer learning something new every day. I like to be cre
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
 <img align="left" alt="Photoshop" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" />
 
-<br/>
-<br/>
-
-<h3 align="left">Stats:</h3>
-
-
-
-![Juuso's GitHub stats](https://github-readme-stats.vercel.app/api?username=juusorutanen&show_icons=true&theme=merko)
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=juusorutanen&show_icons=true&theme=merko&locale=en&layout=compact" alt="juusorutanen" /></p>
 
 
 
