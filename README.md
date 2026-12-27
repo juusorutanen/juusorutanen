@@ -4,8 +4,6 @@
 ** Frontend Developer from Helsinki **
 
 I am a frontend/web developer learning something new every day. I like to be creative and make things look nice and user-friendly.
-You can reach me at https://juusorutanen.com/.
-
 
 <h3 align="left">Languages and Tools:</h3>
 <img align="left" alt="JavaScript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
